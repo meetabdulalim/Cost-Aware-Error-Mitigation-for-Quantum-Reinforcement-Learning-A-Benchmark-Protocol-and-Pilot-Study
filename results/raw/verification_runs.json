@@ -1,0 +1,1 @@
+[{"noise": "coherent", "mit": "dd", "seed": 10, "perf": 29.65, "reference": 29.65, "identical": true}, {"noise": "incoherent", "mit": "ro", "seed": 10, "perf": 24.3, "reference": 24.3, "identical": true}]
